@@ -1,0 +1,197 @@
+job_id,company,role,location,experience,description
+J001,Sample Employer 1,Data Analyst,Chennai,0,Required: SQL.
+J002,Sample Employer 2,Data Analyst,Bengaluru,1,"Required skills:
+- SQL
+- Excel
+- Python
+- Power BI
+- teamwork"
+J003,Sample Employer 3,Data Analyst,Hyderabad,2,"Required technical skills: SQL, Excel, Python, Tableau, Power BI. Strong problem solving is expected."
+J004,Sample Employer 4,Data Analyst,Pune,3,"Required technical skills: SQL, Excel, Python, Tableau, Power BI, Pandas. Strong time management is expected."
+J005,Sample Employer 5,Data Analyst,Coimbatore,0,"Required technical skills: SQL, Excel, Python, Tableau, Data Visualization. Strong attention to detail is expected."
+J006,Sample Employer 6,Data Analyst,Chennai,1,"Required skills:
+- SQL
+- Excel
+- Python
+- Power BI
+- communication"
+J007,Sample Employer 7,Data Analyst,Bengaluru,2,"Required technical skills: SQL, Excel, Python, Power BI. Strong teamwork is expected."
+J008,Sample Employer 8,Data Analyst,Hyderabad,3,"Required technical skills: SQL, Excel, Python, Tableau, Power BI, Pandas. Strong problem solving is expected."
+J009,Sample Employer 1,Data Analyst,Pune,0,"Required technical skills: SQL, Excel, Python, Tableau. Strong time management is expected."
+J010,Sample Employer 2,Data Analyst,Coimbatore,1,"Required skills:
+- SQL
+- Excel
+- Python
+- Tableau
+- Data Visualization
+- Power BI
+- attention to detail"
+J011,Sample Employer 3,Data Analyst,Chennai,2,"Required technical skills: SQL, Excel, Python, Power BI. Strong communication is expected."
+J012,Sample Employer 4,Data Analyst,Bengaluru,3,"Required technical skills: SQL, Excel, Python, Power BI, Pandas. Strong teamwork is expected."
+J013,Sample Employer 5,Data Analyst,Hyderabad,0,"Required technical skills: SQL, Excel, Python, Tableau. Strong problem solving is expected."
+J014,Sample Employer 6,Data Analyst,Pune,1,"Required skills:
+- SQL
+- Excel
+- Python
+- Tableau
+- Power BI
+- time management"
+J015,Sample Employer 7,Data Analyst,Coimbatore,2,"Required technical skills: SQL, Excel, Python, Tableau, Data Visualization, Power BI. Strong attention to detail is expected."
+J016,Sample Employer 8,Data Analyst,Chennai,3,"Required technical skills: SQL, Excel, Python, Power BI, Pandas. Strong communication is expected."
+J017,Sample Employer 1,Data Analyst,Bengaluru,0,"Required technical skills: SQL, Excel, Python. Strong teamwork is expected."
+J018,Sample Employer 2,Data Analyst,Hyderabad,1,"Required skills:
+- SQL
+- Excel
+- Python
+- Tableau
+- Power BI
+- problem solving"
+J019,Sample Employer 3,Data Analyst,Pune,2,"Required technical skills: SQL, Excel, Python, Tableau, Power BI. Strong time management is expected."
+J020,Sample Employer 4,Data Analyst,Coimbatore,3,"Required technical skills: SQL, Excel, Python, Tableau, Data Visualization, Power BI, Pandas. Strong attention to detail is expected."
+J021,Sample Employer 1,Frontend Developer,Chennai,0,Required: HTML.
+J022,Sample Employer 2,Frontend Developer,Bengaluru,1,"Required skills:
+- HTML
+- CSS
+- JS
+- React
+- teamwork"
+J023,Sample Employer 3,Frontend Developer,Hyderabad,2,"Required technical skills: HTML, CSS, JS, TypeScript, React. Strong problem solving is expected."
+J024,Sample Employer 4,Frontend Developer,Pune,3,"Required technical skills: HTML, CSS, JS, TypeScript, React, Git. Strong time management is expected."
+J025,Sample Employer 5,Frontend Developer,Coimbatore,0,"Required technical skills: HTML, CSS, JS, TypeScript, Accessibility. Strong attention to detail is expected."
+J026,Sample Employer 6,Frontend Developer,Chennai,1,"Required skills:
+- HTML
+- CSS
+- JS
+- React
+- communication"
+J027,Sample Employer 7,Frontend Developer,Bengaluru,2,"Required technical skills: HTML, CSS, JS, React. Strong teamwork is expected."
+J028,Sample Employer 8,Frontend Developer,Hyderabad,3,"Required technical skills: HTML, CSS, JS, TypeScript, React, Git. Strong problem solving is expected."
+J029,Sample Employer 1,Frontend Developer,Pune,0,"Required technical skills: HTML, CSS, JS, TypeScript. Strong time management is expected."
+J030,Sample Employer 2,Frontend Developer,Coimbatore,1,"Required skills:
+- HTML
+- CSS
+- JS
+- TypeScript
+- Accessibility
+- React
+- attention to detail"
+J031,Sample Employer 3,Frontend Developer,Chennai,2,"Required technical skills: HTML, CSS, JS, React. Strong communication is expected."
+J032,Sample Employer 4,Frontend Developer,Bengaluru,3,"Required technical skills: HTML, CSS, JS, React, Git. Strong teamwork is expected."
+J033,Sample Employer 5,Frontend Developer,Hyderabad,0,"Required technical skills: HTML, CSS, JS, TypeScript. Strong problem solving is expected."
+J034,Sample Employer 6,Frontend Developer,Pune,1,"Required skills:
+- HTML
+- CSS
+- JS
+- TypeScript
+- React
+- time management"
+J035,Sample Employer 7,Frontend Developer,Coimbatore,2,"Required technical skills: HTML, CSS, JS, TypeScript, Accessibility, React. Strong attention to detail is expected."
+J036,Sample Employer 8,Frontend Developer,Chennai,3,"Required technical skills: HTML, CSS, JS, React, Git. Strong communication is expected."
+J037,Sample Employer 1,Frontend Developer,Bengaluru,0,"Required technical skills: HTML, CSS, JS. Strong teamwork is expected."
+J038,Sample Employer 2,Frontend Developer,Hyderabad,1,"Required skills:
+- HTML
+- CSS
+- JS
+- TypeScript
+- React
+- problem solving"
+J039,Sample Employer 3,Frontend Developer,Pune,2,"Required technical skills: HTML, CSS, JS, TypeScript, React. Strong time management is expected."
+J040,Sample Employer 4,Frontend Developer,Coimbatore,3,"Required technical skills: HTML, CSS, JS, TypeScript, Accessibility, React, Git. Strong attention to detail is expected."
+J041,Sample Employer 1,ML Engineer,Chennai,0,Required: Python.
+J042,Sample Employer 2,ML Engineer,Bengaluru,1,"Required skills:
+- Python
+- ML
+- PyTorch
+- scikit-learn
+- teamwork"
+J043,Sample Employer 3,ML Engineer,Hyderabad,2,"Required technical skills: Python, ML, PyTorch, Docker, scikit-learn. Strong problem solving is expected."
+J044,Sample Employer 4,ML Engineer,Pune,3,"Required technical skills: Python, ML, PyTorch, Docker, scikit-learn, SQL. Strong time management is expected."
+J045,Sample Employer 5,ML Engineer,Coimbatore,0,"Required technical skills: Python, ML, PyTorch, Docker, MLOps. Strong attention to detail is expected."
+J046,Sample Employer 6,ML Engineer,Chennai,1,"Required skills:
+- Python
+- ML
+- PyTorch
+- scikit-learn
+- communication"
+J047,Sample Employer 7,ML Engineer,Bengaluru,2,"Required technical skills: Python, ML, PyTorch, scikit-learn. Strong teamwork is expected."
+J048,Sample Employer 8,ML Engineer,Hyderabad,3,"Required technical skills: Python, ML, PyTorch, Docker, scikit-learn, SQL. Strong problem solving is expected."
+J049,Sample Employer 1,ML Engineer,Pune,0,"Required technical skills: Python, ML, PyTorch, Docker. Strong time management is expected."
+J050,Sample Employer 2,ML Engineer,Coimbatore,1,"Required skills:
+- Python
+- ML
+- PyTorch
+- Docker
+- MLOps
+- scikit-learn
+- attention to detail"
+J051,Sample Employer 3,ML Engineer,Chennai,2,"Required technical skills: Python, ML, PyTorch, scikit-learn. Strong communication is expected."
+J052,Sample Employer 4,ML Engineer,Bengaluru,3,"Required technical skills: Python, ML, PyTorch, scikit-learn, SQL. Strong teamwork is expected."
+J053,Sample Employer 5,ML Engineer,Hyderabad,0,"Required technical skills: Python, ML, PyTorch, Docker. Strong problem solving is expected."
+J054,Sample Employer 6,ML Engineer,Pune,1,"Required skills:
+- Python
+- ML
+- PyTorch
+- Docker
+- scikit-learn
+- time management"
+J055,Sample Employer 7,ML Engineer,Coimbatore,2,"Required technical skills: Python, ML, PyTorch, Docker, MLOps, scikit-learn. Strong attention to detail is expected."
+J056,Sample Employer 8,ML Engineer,Chennai,3,"Required technical skills: Python, ML, PyTorch, scikit-learn, SQL. Strong communication is expected."
+J057,Sample Employer 1,ML Engineer,Bengaluru,0,"Required technical skills: Python, ML, PyTorch. Strong teamwork is expected."
+J058,Sample Employer 2,ML Engineer,Hyderabad,1,"Required skills:
+- Python
+- ML
+- PyTorch
+- Docker
+- scikit-learn
+- problem solving"
+J059,Sample Employer 3,ML Engineer,Pune,2,"Required technical skills: Python, ML, PyTorch, Docker, scikit-learn. Strong time management is expected."
+J060,Sample Employer 4,ML Engineer,Coimbatore,3,"Required technical skills: Python, ML, PyTorch, Docker, MLOps, scikit-learn, SQL. Strong attention to detail is expected."
+J061,Sample Employer 1,Cloud Support Engineer,Chennai,0,Required: Linux.
+J062,Sample Employer 2,Cloud Support Engineer,Bengaluru,1,"Required skills:
+- Linux
+- Networking
+- AWS
+- Azure
+- teamwork"
+J063,Sample Employer 3,Cloud Support Engineer,Hyderabad,2,"Required technical skills: Linux, Networking, AWS, Docker, Azure. Strong problem solving is expected."
+J064,Sample Employer 4,Cloud Support Engineer,Pune,3,"Required technical skills: Linux, Networking, AWS, Docker, Azure, Bash. Strong time management is expected."
+J065,Sample Employer 5,Cloud Support Engineer,Coimbatore,0,"Required technical skills: Linux, Networking, AWS, Docker, Troubleshooting. Strong attention to detail is expected."
+J066,Sample Employer 6,Cloud Support Engineer,Chennai,1,"Required skills:
+- Linux
+- Networking
+- AWS
+- Azure
+- communication"
+J067,Sample Employer 7,Cloud Support Engineer,Bengaluru,2,"Required technical skills: Linux, Networking, AWS, Azure. Strong teamwork is expected."
+J068,Sample Employer 8,Cloud Support Engineer,Hyderabad,3,"Required technical skills: Linux, Networking, AWS, Docker, Azure, Bash. Strong problem solving is expected."
+J069,Sample Employer 1,Cloud Support Engineer,Pune,0,"Required technical skills: Linux, Networking, AWS, Docker. Strong time management is expected."
+J070,Sample Employer 2,Cloud Support Engineer,Coimbatore,1,"Required skills:
+- Linux
+- Networking
+- AWS
+- Docker
+- Troubleshooting
+- Azure
+- attention to detail"
+J071,Sample Employer 3,Cloud Support Engineer,Chennai,2,"Required technical skills: Linux, Networking, AWS, Azure. Strong communication is expected."
+J072,Sample Employer 4,Cloud Support Engineer,Bengaluru,3,"Required technical skills: Linux, Networking, AWS, Azure, Bash. Strong teamwork is expected."
+J073,Sample Employer 5,Cloud Support Engineer,Hyderabad,0,"Required technical skills: Linux, Networking, AWS, Docker. Strong problem solving is expected."
+J074,Sample Employer 6,Cloud Support Engineer,Pune,1,"Required skills:
+- Linux
+- Networking
+- AWS
+- Docker
+- Azure
+- time management"
+J075,Sample Employer 7,Cloud Support Engineer,Coimbatore,2,"Required technical skills: Linux, Networking, AWS, Docker, Troubleshooting, Azure. Strong attention to detail is expected."
+J076,Sample Employer 8,Cloud Support Engineer,Chennai,3,"Required technical skills: Linux, Networking, AWS, Azure, Bash. Strong communication is expected."
+J077,Sample Employer 1,Cloud Support Engineer,Bengaluru,0,"Required technical skills: Linux, Networking, AWS. Strong teamwork is expected."
+J078,Sample Employer 2,Cloud Support Engineer,Hyderabad,1,"Required skills:
+- Linux
+- Networking
+- AWS
+- Docker
+- Azure
+- problem solving"
+J079,Sample Employer 3,Cloud Support Engineer,Pune,2,"Required technical skills: Linux, Networking, AWS, Docker, Azure. Strong time management is expected."
+J080,Sample Employer 4,Cloud Support Engineer,Coimbatore,3,"Required technical skills: Linux, Networking, AWS, Docker, Troubleshooting, Azure, Bash. Strong attention to detail is expected."

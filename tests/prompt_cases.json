@@ -1,0 +1,74 @@
+[
+  {
+    "job_id": "T01",
+    "description": "SQL required.",
+    "expected_skills": [{"name": "SQL", "category": "technical"}]
+  },
+  {
+    "job_id": "T02",
+    "description": "Required skills: Python, Excel.",
+    "expected_skills": [
+      {"name": "Python", "category": "technical"},
+      {"name": "Excel", "category": "technical"}
+    ]
+  },
+  {
+    "job_id": "T03",
+    "description": "Required skills:\n- JavaScript\n- React\n- Teamwork",
+    "expected_skills": [
+      {"name": "JavaScript", "category": "technical"},
+      {"name": "React", "category": "technical"},
+      {"name": "Teamwork", "category": "soft"}
+    ]
+  },
+  {
+    "job_id": "T04",
+    "description": "Preferred:\n* AWS\n* written communication",
+    "expected_skills": [
+      {"name": "AWS", "category": "technical"},
+      {"name": "Communication", "category": "soft"}
+    ]
+  },
+  {
+    "job_id": "T05",
+    "description": "Build reports in Power BI. Clear written communication preferred.",
+    "expected_skills": [
+      {"name": "Power BI", "category": "technical"},
+      {"name": "Communication", "category": "soft"}
+    ]
+  },
+  {
+    "job_id": "T06",
+    "description": "Machine learning (ML) experience preferred; Python a plus.",
+    "expected_skills": [
+      {"name": "Machine Learning", "category": "technical"},
+      {"name": "Python", "category": "technical"}
+    ]
+  },
+  {
+    "job_id": "T07",
+    "description": "Position calls for clear communication and good listening.",
+    "expected_skills": [{"name": "Communication", "category": "soft"}]
+  },
+  {
+    "job_id": "T08",
+    "description": "No tools or programming languages are named in this posting.",
+    "expected_skills": []
+  },
+  {
+    "job_id": "T09",
+    "description": "Collaboration and problem-solving are important.",
+    "expected_skills": [
+      {"name": "Teamwork", "category": "soft"},
+      {"name": "Problem Solving", "category": "soft"}
+    ]
+  },
+  {
+    "job_id": "T10",
+    "description": "Use C++ and Azure in the deployment environment.",
+    "expected_skills": [
+      {"name": "C++", "category": "technical"},
+      {"name": "Microsoft Azure", "category": "technical"}
+    ]
+  }
+]
