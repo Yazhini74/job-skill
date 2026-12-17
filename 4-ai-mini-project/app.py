@@ -253,19 +253,86 @@ def main() -> None:
     st.markdown(
         """
         <style>
-        .stApp { background: #f5f8fc; }
-        [data-testid="stSidebar"] { background: #eaf2fb; }
-        [data-testid="stMetric"] {
-            background: #ffffff; border: 1px solid #d8e5f3; padding: 1rem;
-            border-radius: 0.75rem;
+        :root { --primary-color: #f04d5e; }
+        [data-testid="stAppViewContainer"], .stApp {
+            background: #0d1117 !important; color: #d9e2ec !important; color-scheme: dark;
         }
-        h1, h2, h3 { color: #123b68; }
+        [data-testid="stHeader"] { background: rgba(13, 17, 23, 0.92); }
+        [data-testid="stSidebar"] {
+            background: #111821 !important; border-right: 1px solid #263241;
+        }
+        [data-testid="stSidebar"] :is(h1, h2, h3, p, label, span) {
+            color: #d9e2ec !important;
+        }
+        .block-container { max-width: 1180px; padding-top: 2.1rem; padding-bottom: 3rem; }
+        .eyebrow {
+            color: #ff7885; font-size: 0.74rem; font-weight: 750;
+            letter-spacing: 0.14em; margin-bottom: -0.5rem;
+        }
+        [data-testid="stAppViewContainer"] h1,
+        [data-testid="stAppViewContainer"] h2,
+        [data-testid="stAppViewContainer"] h3,
+        [data-testid="stAppViewContainer"] [data-testid="stMarkdownContainer"] p,
+        [data-testid="stAppViewContainer"] [data-testid="stMarkdownContainer"] li {
+            color: #e7edf5 !important;
+        }
+        h1 { letter-spacing: -0.035em; font-size: 2.35rem; }
+        h2, h3 { letter-spacing: -0.015em; }
+        [data-testid="stAppViewContainer"] [data-testid="stCaptionContainer"],
+        [data-testid="stAppViewContainer"] [data-testid="stCaptionContainer"] p {
+            color: #9eacbc !important;
+        }
+        [data-testid="stMetric"] {
+            background: #151d27; border: 1px solid #2a3746; padding: 1rem 1.1rem;
+            border-radius: 0.9rem; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.16);
+        }
+        [data-testid="stMetricLabel"] { color: #aab8c7; }
+        [data-testid="stMetricValue"] { color: #f3f6fa; }
+        [data-testid="stBaseButton-primary"],
+        [data-testid="stBaseButton-primary"] :is(span, p) {
+            background: #e74355 !important; color: #ffffff !important; border-color: #e74355 !important;
+            border-radius: 0.65rem; font-weight: 650; min-height: 2.8rem;
+        }
+        [data-testid="stBaseButton-primary"]:hover,
+        [data-testid="stBaseButton-primary"]:hover :is(span, p) {
+            background: #c93447 !important; color: #ffffff !important; border-color: #c93447 !important;
+        }
+        [data-testid="stBaseButton-secondary"], .stDownloadButton button {
+            background: #18212b; color: #e3ebf3; border-radius: 0.65rem; border-color: #334252;
+        }
+        [data-testid="stExpander"] {
+            background: #121922; border: 1px solid #273442; border-radius: 0.8rem;
+        }
+        [data-testid="stDataFrame"] { border: 1px solid #2a3746; border-radius: 0.7rem; }
+        [data-baseweb="tag"], [data-testid="stSidebar"] [data-baseweb="tag"] {
+            background: #472731 !important; color: #ffd4da !important;
+        }
+        [data-testid="stFileUploaderDropzone"] {
+            background: #151d27 !important; border: 1px dashed #465668 !important;
+        }
+        [data-testid="stFileUploaderDropzone"] :is(span, p, small) {
+            color: #c0ccd8 !important;
+        }
+        [data-testid="stAlert"] :is(p, span) { color: #e2eaf2 !important; }
+        [data-testid="stAlert"] { border-radius: 0.75rem; }
+        [data-baseweb="select"] > div, input, textarea {
+            background: #171f29 !important; color: #e7edf5 !important; border-color: #354454 !important;
+        }
+        a { color: #ff8994 !important; }
+        [data-testid="stAppViewContainer"] [data-testid="stHeading"] :is(h1, h2, h3),
+        [data-testid="stAppViewContainer"] .stHeading :is(h1, h2, h3),
+        [data-testid="stAppViewContainer"] h1,
+        [data-testid="stAppViewContainer"] h2,
+        [data-testid="stAppViewContainer"] h3 {
+            color: #f3f6fa !important; -webkit-text-fill-color: #f3f6fa !important; opacity: 1 !important;
+        }
         </style>
         """,
         unsafe_allow_html=True,
     )
+    st.markdown("<div class='eyebrow'></div>", unsafe_allow_html=True)
     st.title("Job Posting Skill Extractor")
-    st.caption("Discover which technical and soft skills appear in job descriptions.")
+    st.caption("Find the skills employers ask for most, backed by evidence from each job description.")
 
     with st.expander("How it works and what is sent to Groq"):
         st.markdown(
@@ -277,7 +344,10 @@ def main() -> None:
         )
         st.caption("Use synthetic or public postings. Do not upload personal or confidential data.")
 
-    uploaded_file = st.file_uploader("Upload your job postings CSV", type="csv")
+    with st.container(border=True):
+        st.markdown("### 1 · Upload job postings")
+        st.caption("Choose a CSV with job_id, company, role, location, experience, and description columns.")
+        uploaded_file = st.file_uploader("Job postings CSV", type="csv", label_visibility="collapsed")
     if uploaded_file is None:
         st.info("Upload a CSV to begin. A sample file is available at `data/job_postings.csv`.")
         return
@@ -288,15 +358,20 @@ def main() -> None:
         return
     assert jobs is not None
     st.success(f"Loaded {len(jobs)} job postings.")
-    with st.expander("Preview uploaded postings", expanded=True):
+    overview = st.columns(3)
+    overview[0].metric("Job postings", len(jobs))
+    overview[1].metric("Distinct roles", jobs["role"].nunique())
+    overview[2].metric("Required fields", len(REQUIRED_COLUMNS))
+    with st.expander("Preview uploaded postings", expanded=False):
         st.dataframe(jobs.head(10), hide_index=True, use_container_width=True)
 
     with st.sidebar:
-        st.header("Filters")
+        st.header("Analysis setup")
+        st.caption("Choose roles and model for this run.")
         roles = sorted(jobs["role"].unique().tolist())
         selected_roles = st.multiselect("Job roles", roles, default=roles)
         model = st.text_input(
-            "Groq model",
+            "Groq model ID",
             value=os.getenv("GROQ_MODEL", DEFAULT_MODEL),
             help="Use an active model ID from Groq's model list.",
         )
@@ -306,8 +381,8 @@ def main() -> None:
         api_key = get_api_key()
         if not api_key:
             st.error(
-                "Groq API key not found. Add GROQ_API_KEY to `.env` locally or to "
-                "Streamlit Community Cloud secrets."
+                "Groq API key not found. Copy `.env.example` to `.env`, add your key after "
+                "GROQ_API_KEY=, save the file, then restart Streamlit."
             )
             return
         if not model.strip():
@@ -345,7 +420,12 @@ def main() -> None:
         st.warning("No skills passed source-text verification. Review the descriptions and any batch errors.")
         return
 
-    st.subheader("Skill demand by role")
+    st.markdown(
+        '<h2 style="color:#f3f6fa !important;-webkit-text-fill-color:#f3f6fa !important;'
+        'font-size:1.5rem;font-weight:650;margin:0.5rem 0 0.8rem;">'
+        'Skill demand by role</h2>',
+        unsafe_allow_html=True,
+    )
     available_roles = sorted(filtered_jobs["role"].unique().tolist())
     role = st.selectbox("Selected role", available_roles)
     role_skills = extracted[extracted["role"] == role]
